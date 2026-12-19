@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYBER CUP — киберспортивные турниры</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container navbar">
+        <a href="#" class="logo">CYBER<span>CUP</span></a>
+
+        <nav>
+            <a href="#tournaments">Турниры</a>
+            <a href="#cart">Выбранные турниры (<span id="count">0</span>)</a>
+            <a href="#schedule">Расписание</a>
+            <a href="#rules">Правила</a>
+            <a href="#partners">Спонсорам</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container hero-content">
+            <div>
+                <span class="label">Киберспортивная площадка</span>
+                <h1>Играй.<br>Соревнуйся.<br><span>Побеждай.</span></h1>
+                <p>
+                    Собери команду, прими участие в турнире
+                    и поборись за призовой фонд на площадке
+                    компьютерных клубов ООО «КИБОРГ».
+                </p>
+                <a href="#tournaments" class="button">
+                    Найти турнир
+                </a>
+            </div>
+
+            <div class="hero-card">
+                <p>ГЛАВНЫЙ ТУРНИР</p>
+                <div class="cup">&#127942;</div>
+                <h2>CS2 WINTER CUP</h2>
+                <span>26 декабря 2026</span>
+                <strong>20 000 ₽</strong>
+                <p>Призовой фонд</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats container">
+        <div>
+            <strong>3</strong>
+            <p>Игровые дисциплины</p>
+        </div>
+        <div>
+            <strong>40</strong>
+            <p>Командных мест</p>
+        </div>
+        <div>
+            <strong>45 000 ₽</strong>
+            <p>Общий призовой фонд</p>
+        </div>
+    </section>
+
+    <section id="tournaments" class="section container">
+        <div class="section-heading">
+            <span class="label">Соревнования</span>
+            <h2>Ближайшие турниры</h2>
+            <p>Выбери игровую дисциплину и собери команду.</p>
+        </div>
+
+        <div class="tournament-grid">
+            <article class="tournament">
+                <div class="game-banner cs">
+                    <span>5 × 5</span>
+                    <h3>CS2</h3>
+                </div>
+                <div class="tournament-body">
+                    <span class="status">Планируется</span>
+                    <h3>CS2 Winter Cup</h3>
+                    <p>Дата: 26 декабря 2026</p>
+                    <p>Количество команд: 16</p>
+                    <p>Взнос с команды: 2000 ₽</p>
+                    <div class="prize">20 000 ₽</div>
+                    <p>Призовой фонд</p>
+                    <a class="button" href="#cs-registration">
+                        Подробнее
+                    </a>
+                    <button class="button add-cart" data-id="cs" type="button">Выбрать турнир</button>
+                </div>
+            </article>
+
+            <article class="tournament">
+                <div class="game-banner dota">
+                    <span>5 × 5</span>
+                    <h3>DOTA 2</h3>
+                </div>
+                <div class="tournament-body">
+                    <span class="status">Планируется</span>
+                    <h3>Dota 2 Battle</h3>
+                    <p>Дата: 27 декабря 2026</p>
+                    <p>Количество команд: 8</p>
+                    <p>Взнос с команды: 2500 ₽</p>
+                    <div class="prize">15 000 ₽</div>
+                    <p>Призовой фонд</p>
+                    <a class="button" href="#dota-registration">
+                        Подробнее
+                    </a>
+                    <button class="button add-cart" data-id="dota" type="button">Выбрать турнир</button>
+                </div>
+            </article>
+
+            <article class="tournament">
+                <div class="game-banner valorant">
+                    <span>5 × 5</span>
+                    <h3>VALORANT</h3>
+                </div>
+                <div class="tournament-body">
+                    <span class="status">Планируется</span>
+                    <h3>Valorant Challenge</h3>
+                    <p>Дата: 28 декабря 2026</p>
+                    <p>Количество команд: 16</p>
+                    <p>Взнос с команды: 1500 ₽</p>
+                    <div class="prize">10 000 ₽</div>
+                    <p>Призовой фонд</p>
+                    <a class="button" href="#valorant-registration">
+                        Подробнее
+                    </a>
+                    <button class="button add-cart" data-id="valorant" type="button">Выбрать турнир</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="cart" class="section container">
+        <div class="section-heading"><span class="label">Регистрация</span><h2>Выбранные турниры</h2></div>
+        <div class="rules-box"><div id="cart-items"></div><p>Итого: <strong id="total">0 ₽</strong></p></div>
+        <form id="application" class="rules-box application-form">
+            <h3>Заявка команды</h3>
+            <label>Название команды<input name="team" required minlength="2" maxlength="80"></label>
+            <label>Имя капитана<input name="captain" required minlength="2" maxlength="80"></label>
+            <label>Email капитана<input name="email" type="email" required maxlength="120"></label>
+            <label>Состав (5 игроков, каждый с новой строки)<textarea name="players" required maxlength="500" rows="5"></textarea></label>
+            <button class="button" type="submit">Отправить заявку</button>
+            <p id="message" role="status" aria-live="polite"></p>
+            <p>Учебная заявка. Оплата не производится.</p>
+        </form>
+    </section>
+    <section id="schedule" class="section container">
+        <div class="section-heading">
+            <span class="label">Календарь</span>
+            <h2>Расписание соревнований</h2>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Дата</th>
+                        <th>Турнир</th>
+                        <th>Начало</th>
+                        <th>Формат</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>26.12.2026</td>
+                        <td>CS2 Winter Cup</td>
+                        <td>12:00</td>
+                        <td>5 × 5</td>
+                    </tr>
+                    <tr>
+                        <td>27.12.2026</td>
+                        <td>Dota 2 Battle</td>
+                        <td>14:00</td>
+                        <td>5 × 5</td>
+                    </tr>
+                    <tr>
+                        <td>28.12.2026</td>
+                        <td>Valorant Challenge</td>
+                        <td>12:00</td>
+                        <td>5 × 5</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="rules" class="section container">
+        <div class="section-heading">
+            <span class="label">Участникам</span>
+            <h2>Как принять участие</h2>
+        </div>
+
+        <div class="steps">
+            <article>
+                <span class="number">01</span>
+                <h3>Выбери турнир</h3>
+                <p>Ознакомься с датой, дисциплиной и стоимостью участия.</p>
+            </article>
+
+            <article>
+                <span class="number">02</span>
+                <h3>Собери команду</h3>
+                <p>Подготовь состав из пяти игроков и выбери капитана.</p>
+            </article>
+
+            <article>
+                <span class="number">03</span>
+                <h3>Подай заявку</h3>
+                <p>Передай данные команды администратору клуба.</p>
+            </article>
+
+            <article>
+                <span class="number">04</span>
+                <h3>Участвуй</h3>
+                <p>Подтверди регистрацию и прибудь к началу турнира.</p>
+            </article>
+        </div>
+
+        <div class="rules-box">
+            <h3>Основные правила</h3>
+            <ol>
+                <li>Запрещено использование читов и стороннего ПО,
+                    предоставляющего игровое преимущество.</li>
+                <li>Участники обязаны соблюдать регламент турнира.</li>
+                <li>Команда должна прибыть до начала соревнований.</li>
+                <li>Оскорбления участников и организаторов запрещены.</li>
+                <li>Спорные ситуации рассматриваются судьёй турнира.</li>
+            </ol>
+        </div>
+    </section>
+
+    <section id="partners" class="section container">
+        <div class="section-heading">
+            <span class="label">Сотрудничество</span>
+            <h2>Предложения для спонсоров</h2>
+            <p>Размещение рекламы в рамках киберспортивных мероприятий.</p>
+        </div>
+
+        <div class="partner-grid">
+            <article class="partner-card">
+                <h3>Базовый пакет</h3>
+                <strong>5000 ₽</strong>
+                <p>Размещение логотипа на странице турнира
+                    и упоминание в информационных материалах.</p>
+                <a href="#contacts" class="button">Обсудить</a>
+            </article>
+
+            <article class="partner-card premium">
+                <h3>Генеральный партнёр</h3>
+                <strong>15 000 ₽</strong>
+                <p>Размещение рекламного баннера, логотипа
+                    и упоминание бренда во время мероприятия.</p>
+                <a href="#contacts" class="button">Обсудить</a>
+            </article>
+        </div>
+    </section>
+
+    <section class="section container">
+        <h2>Частые вопросы</h2>
+
+        <details>
+            <summary>Можно ли участвовать без команды?</summary>
+            <p>В представленных турнирах предусмотрен командный
+                формат. Поиск команды можно обсудить с организатором.</p>
+        </details>
+
+        <details>
+            <summary>Как оплатить участие?</summary>
+            <p>Оплата предусмотрена через администратора клуба.
+                Онлайн-платежи в учебной версии не подключены.</p>
+        </details>
+
+        <details>
+            <summary>Как распределяется призовой фонд?</summary>
+            <p>Порядок распределения призов определяется
+                регламентом конкретного соревнования.</p>
+        </details>
+    </section>
+
+    <section id="contacts" class="section container">
+        <div class="contact-box">
+            <span class="label">Связь с организатором</span>
+            <h2>Готов к соревнованиям?</h2>
+            <p>Организатор: ООО «КИБОРГ»</p>
+            <p>Для участия необходимо обратиться к администратору клуба.</p>
+            <p>Контактные данные уточняются у организации.</p>
+            <a class="button" href="#tournaments">Выбрать турнир</a>
+        </div>
+    </section>
+</main>
+
+<div id="cs-registration" class="modal">
+    <div class="modal-content">
+        <a href="#tournaments" class="close">×</a>
+        <h2>CS2 Winter Cup</h2>
+        <p>Дата: 26 декабря 2026 года.</p>
+        <p>Взнос с команды: 2000 рублей.</p>
+        <p>Для регистрации подготовьте название команды,
+            список игроков и контакт капитана.</p>
+        <a href="#contacts" class="button">К организатору</a>
+    </div>
+</div>
+
+<div id="dota-registration" class="modal">
+    <div class="modal-content">
+        <a href="#tournaments" class="close">×</a>
+        <h2>Dota 2 Battle</h2>
+        <p>Дата: 27 декабря 2026 года.</p>
+        <p>Взнос с команды: 2500 рублей.</p>
+        <p>Для регистрации подготовьте название команды,
+            список игроков и контакт капитана.</p>
+        <a href="#contacts" class="button">К организатору</a>
+    </div>
+</div>
+
+<div id="valorant-registration" class="modal">
+    <div class="modal-content">
+        <a href="#tournaments" class="close">×</a>
+        <h2>Valorant Challenge</h2>
+        <p>Дата: 28 декабря 2026 года.</p>
+        <p>Взнос с команды: 1500 рублей.</p>
+        <p>Для регистрации подготовьте название команды,
+            список игроков и контакт капитана.</p>
+        <a href="#contacts" class="button">К организатору</a>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <a class="logo" href="#">CYBER<span>CUP</span></a>
+        <p>© 2026 ООО «КИБОРГ»</p>
+        <p>Учебный проект. Турниры, даты и цены демонстрационные.</p>
+    </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,525 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0d0b16;
+    color: #f5f3ff;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    background: #141020;
+    border-bottom: 1px solid #302641;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.logo {
+    color: white;
+    font-weight: 900;
+    font-size: 26px;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #b084ff;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: #c6bdd7;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #b084ff;
+}
+
+.hero {
+    background:
+        radial-gradient(ellipse at 85% 30%,
+        #482481, transparent 55%),
+        linear-gradient(120deg, #100c1c, #211339);
+    padding: 80px 0;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 6vw, 80px);
+    line-height: 1.1;
+    margin: 20px 0;
+    text-transform: uppercase;
+}
+
+.hero h1 span {
+    color: #b084ff;
+}
+
+.hero p {
+    color: #c6bdd7;
+    max-width: 560px;
+    margin-bottom: 20px;
+}
+
+.label {
+    color: #b084ff;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.button {
+    display: inline-block;
+    background: #7542d6;
+    color: white;
+    border-radius: 6px;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 18px;
+    transition: 0.2s;
+}
+
+.button:hover {
+    background: #9362ee;
+    transform: translateY(-2px);
+}
+
+.hero-card {
+    background: #1c132e;
+    border: 1px solid #8755d6;
+    border-radius: 18px;
+    text-align: center;
+    padding: 35px;
+    box-shadow: 0 0 45px rgba(135, 85, 214, 0.2);
+}
+
+.hero-card p {
+    margin: 0 auto 10px;
+}
+
+.cup {
+    font-size: 85px;
+}
+
+.hero-card h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.hero-card strong {
+    display: block;
+    font-size: 42px;
+    color: #b084ff;
+    margin-top: 15px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: center;
+    padding: 35px 0;
+    border-bottom: 1px solid #302641;
+}
+
+.stats strong {
+    color: #b084ff;
+    font-size: 34px;
+}
+
+.stats p {
+    color: #c6bdd7;
+}
+
+.section {
+    padding: 55px 0;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #c6bdd7;
+}
+
+.tournament-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.tournament {
+    background: #191426;
+    border: 1px solid #352947;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.2s;
+}
+
+.tournament:hover {
+    border-color: #b084ff;
+    transform: translateY(-5px);
+}
+
+.game-banner {
+    min-height: 180px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.game-banner h3 {
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.game-banner span {
+    align-self: flex-start;
+    background: rgba(0, 0, 0, 0.35);
+    border-radius: 5px;
+    padding: 4px 12px;
+}
+
+.cs {
+    background: linear-gradient(135deg, #643209, #c88122);
+}
+
+.dota {
+    background: linear-gradient(135deg, #4e1019, #a02c42);
+}
+
+.valorant {
+    background: linear-gradient(135deg, #361b46, #c13857);
+}
+
+.tournament-body {
+    padding: 25px;
+}
+
+.tournament-body h3 {
+    margin-top: 15px;
+}
+
+.tournament-body p {
+    color: #c6bdd7;
+    font-size: 15px;
+}
+
+.status {
+    display: inline-block;
+    background: #302342;
+    color: #d3baff;
+    border-radius: 5px;
+    padding: 5px 12px;
+    font-size: 12px;
+}
+
+.prize {
+    font-size: 32px;
+    font-weight: bold;
+    color: #b084ff;
+    margin-top: 20px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #191426;
+    min-width: 550px;
+}
+
+th,
+td {
+    padding: 18px;
+    text-align: left;
+    border-bottom: 1px solid #352947;
+}
+
+th {
+    background: #2b1c43;
+    color: #d3baff;
+}
+
+td {
+    color: #d8d1e4;
+}
+
+tbody tr:hover {
+    background: #211a31;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.steps article {
+    background: #191426;
+    padding: 24px;
+    border: 1px solid #352947;
+    border-radius: 10px;
+}
+
+.steps p {
+    color: #c6bdd7;
+}
+
+.number {
+    display: block;
+    color: #b084ff;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.rules-box {
+    background: #191426;
+    border: 1px solid #352947;
+    border-radius: 10px;
+    padding: 30px;
+    margin-top: 25px;
+}
+
+.rules-box ol {
+    padding-left: 25px;
+    color: #c6bdd7;
+}
+
+.rules-box li {
+    margin-bottom: 10px;
+}
+
+.partner-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.partner-card {
+    background: #191426;
+    border: 1px solid #352947;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.partner-card strong {
+    display: block;
+    font-size: 36px;
+    color: #b084ff;
+    margin: 15px 0;
+}
+
+.partner-card p {
+    color: #c6bdd7;
+}
+
+.premium {
+    background: #251838;
+    border-color: #b084ff;
+}
+
+details {
+    background: #191426;
+    border: 1px solid #352947;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 12px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+details p {
+    color: #c6bdd7;
+    margin-top: 12px;
+}
+
+.contact-box {
+    background: linear-gradient(120deg, #211339, #382052);
+    border: 1px solid #8755d6;
+    border-radius: 14px;
+    text-align: center;
+    padding: 50px 25px;
+}
+
+.contact-box h2 {
+    margin-top: 15px;
+}
+
+.contact-box p {
+    color: #d8d1e4;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: rgba(0, 0, 0, 0.85);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal:target {
+    display: flex;
+}
+
+.modal-content {
+    background: #191426;
+    border: 1px solid #b084ff;
+    border-radius: 12px;
+    padding: 35px;
+    width: 100%;
+    max-width: 500px;
+    position: relative;
+}
+
+.modal-content p {
+    margin-bottom: 10px;
+    color: #c6bdd7;
+}
+
+.close {
+    position: absolute;
+    top: 5px;
+    right: 15px;
+    color: white;
+    font-size: 30px;
+    text-decoration: none;
+}
+
+footer {
+    background: #141020;
+    border-top: 1px solid #302641;
+    text-align: center;
+    padding: 30px 0;
+    color: #aaa0ba;
+    font-size: 14px;
+}
+
+footer .logo {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+a:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #b084ff;
+    outline-offset: 4px;
+}
+
+@media (max-width: 900px) {
+    .hero-content,
+    .tournament-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 550px) {
+    .stats,
+    .steps,
+    .partner-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 50px 0;
+    }
+
+    .section {
+        padding: 35px 0;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    .hero-card strong {
+        font-size: 32px;
+    }
+}
+
+/* Дополнительные модули производственной практики */
+button.button { border: 0; cursor: pointer; font: inherit; font-weight: bold; }
+.add-cart { margin-top: 8px; }
+.application-form { margin-top: 20px; display: grid; gap: 12px; }
+.application-form label { display: grid; gap: 5px; }
+.application-form input, .application-form textarea { width: 100%; padding: 12px; border: 1px solid #55436e; border-radius: 6px; background: #141020; color: #f5f3ff; font: inherit; }
+.cart-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #302641; }
+#message { color: #d3baff; overflow-wrap: anywhere; }
